@@ -2,7 +2,7 @@
 
 **Você escreve. Ele corrige. Você aprende.**
 
-Professor de português brasileiro · versão 1.4.0
+Professor de português brasileiro · versão 1.6.1 — em estabilização
 
 Lápis Vermelho é um plugin educacional de português brasileiro, desenvolvido para auxiliar na revisão de textos, na compreensão das regras gramaticais e no desenvolvimento da escrita autoral.
 
@@ -36,6 +36,8 @@ O conteúdo, as ideias, os argumentos e as opiniões continuam pertencendo ao au
 | Aluno — correção assistida | Avaliação das tentativas do estudante. |
 | Aluno — correção direta | Correção acompanhada de explicações. |
 | Aprender | Aulas de português, exemplos, diagramas e exercícios guiados. |
+| Normalização documental | Diagnóstico de diagramação e formatação solicitada conforme perfil e requisitos aplicáveis. |
+| Revisão editorial digital | Diagnóstico e correção autorizada de blogs, documentação e publicações digitais, preservando código e metadados. |
 
 O Modo Aprender pode ser utilizado sem um texto para revisão. A versão 1.3.0 inclui aulas-modelo de crase e dos quatro porquês. Os recursos visuais e interativos dependem do ambiente de execução.
 
@@ -51,6 +53,10 @@ Essas referências orientam o trabalho pedagógico; não implicam certificação
 
 A versão 1.4.0 oferece opções de apresentação e ritmo de aprendizagem, incluindo correção sem vermelho, perfis de contraste, modo monocromático, alternativas textuais para diagramas e exercícios em etapas. Consulte a [política de acessibilidade](docs/ACCESSIBILITY.md).
 
+## Qualidade e homologação
+
+A versão 1.6.1 resolve conflitos entre instruções dos modos, estabelece precedência e introduz uma suíte inicial privada de regressão. A auditoria estática foi concluída; a homologação comportamental permanece pendente. Consulte o [plano público de qualidade](docs/QUALITY.md) e o [histórico de versões](CHANGELOG.md).
+
 ## Identidade visual
 
 Consulte o [guia de identidade visual](docs/BRAND_GUIDE.md).
@@ -60,7 +66,8 @@ Consulte o [guia de identidade visual](docs/BRAND_GUIDE.md).
 | Formato | Descrição |
 | --- | --- |
 | Texto | Conteúdo enviado diretamente na conversa. |
-| Markdown | Artigos, documentação e anotações. |
+| Markdown e MDX | Artigos, documentação e anotações; preservação de componentes e metadados. |
+| HTML, LaTeX e ODT | Diagnóstico e normalização quando houver suporte no ambiente. |
 | PDF | Livros, artigos e documentos. |
 | Word | Documentos editáveis. |
 | TXT | Arquivos de texto simples. |
