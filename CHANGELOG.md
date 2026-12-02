@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## 1.6.2 — Gramática e pedagogia
+- Revisão da aula de crase: demonstrativos, relativos, locuções e casos facultativos.
+- Refinamento dos porquês pela função sintática, inclusive perguntas com conjunção causal.
+- Casos contrastantes de concordância, regência, pontuação e variantes legítimas.
+- Pistas graduadas, avaliação das tentativas e progressão didática sem entrega antecipada de respostas.
+- 90 novos cenários de regressão: 30 de gramática, 20 de autoria, 20 do Modo Aluno e 20 do Modo Aprender.
+- 110 cenários estruturados no total, ainda sem execução comportamental registrada. Publicação privada e validação estática confirmadas.
+
 ## 1.6.1 — Consistência das instruções
 - Precedência explícita entre autoria, permissões, modos, acessibilidade e validação.
 - Fluxo geral alinhado aos modos de diagnóstico e orientação.
