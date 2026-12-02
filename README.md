@@ -2,7 +2,7 @@
 
 **Você escreve. Ele corrige. Você aprende.**
 
-Professor de português brasileiro · versão 1.6.2 — em estabilização
+Professor de português brasileiro · versão 1.6.3 — em estabilização
 
 Lápis Vermelho é um plugin educacional de português brasileiro, desenvolvido para auxiliar na revisão de textos, na compreensão das regras gramaticais e no desenvolvimento da escrita autoral.
 
@@ -55,7 +55,7 @@ A versão 1.4.0 oferece opções de apresentação e ritmo de aprendizagem, incl
 
 ## Qualidade e homologação
 
-A versão 1.6.2 refina as explicações gramaticais e pedagógicas, incluindo crase, porquês, concordância, regência e pontuação, e amplia a suíte privada para 110 cenários estruturados de regressão. A precedência entre os modos e as restrições de autoria da versão 1.6.1 foram preservadas. A auditoria estática foi concluída; a homologação comportamental permanece pendente. Consulte o [plano público de qualidade](docs/QUALITY.md) e o [histórico de versões](CHANGELOG.md).
+A versão 1.6.3 consolida a validação documental e editorial, a preservação de regiões técnicas protegidas e a avaliação de acessibilidade baseada em evidências. A suíte privada contém 190 especificações de regressão. A integridade do pacote, a versão instalada e a unicidade dos identificadores foram verificadas; a homologação comportamental permanece pendente. Consulte o [plano público de qualidade](docs/QUALITY.md) e o [histórico de versões](CHANGELOG.md).
 
 ## Identidade visual
 

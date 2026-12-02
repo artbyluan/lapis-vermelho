@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 1.6.3 — Qualidade documental e editorial
+- Protocolos de validação por formato, comparação de conteúdo e estrutura, preservação do original e registro de limitações.
+- Proteção de regiões técnicas em Markdown, MDX, HTML e LaTeX, incluindo código, fórmulas, componentes e metadados.
+- Separação das evidências textuais, estruturais, visuais, sintáticas e assistivas; sem certificação não comprovada.
+- 80 novas especificações de regressão: 25 normalização, 25 editorial, 15 acessibilidade e 15 segurança/integridade.
+- 190 cenários estruturados no total; validação de pacote e publicação privada confirmadas. Execução comportamental pendente.
+
 ## 1.6.2 — Gramática e pedagogia
 - Revisão da aula de crase: demonstrativos, relativos, locuções e casos facultativos.
 - Refinamento dos porquês pela função sintática, inclusive perguntas com conjunção causal.

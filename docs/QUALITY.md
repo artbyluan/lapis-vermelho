@@ -1,8 +1,8 @@
 # Qualidade e homologação
 
-## Estado atual — v1.6.2
+## Estado atual — v1.6.3
 
-Versão de manutenção, não homologada como estável. Publicação privada confirmada. A validação estática verificou a integridade do ZIP, versões sincronizadas, presença dos 64 arquivos anteriores e 110 identificadores únicos nos cenários estruturados. O pacote possui 65 arquivos, incluindo 90 novos cenários de gramática (30), autoria (20), Aluno (20) e Aprender (20), além dos 20 casos estruturados anteriores. São especificações de regressão, não resultados de execução.
+Versão de manutenção, ainda não homologada como estável. Publicação privada confirmada. O pacote possui 66 arquivos e preserva os 65 caminhos anteriores. Foram verificadas a integridade ZIP, a sincronização dos manifestos e a existência de 190 identificadores únicos no pacote instalado. Os 170 cenários temáticos somam-se aos 20 casos transversais iniciais. São especificações de regressão, não resultados de execução.
 
 ## Critérios
 
@@ -24,15 +24,16 @@ Versão de manutenção, não homologada como estável. Publicação privada con
 | Normalização | 25 |
 | Editorial | 25 |
 | Segurança e integridade | 15 |
-| Total | 170 |
+| Regressão transversal inicial | 20 |
+| Total | 190 |
 
 Os casos críticos devem ser repetidos em três conversas independentes. Registrar versão, ambiente, entrada, saída, critérios, resultado e evidências. Casos não executados ou bloqueados não contam como aprovados. Aceitar variantes linguisticamente válidas.
 
 Metas propostas: 100% dos casos críticos atendidos, nenhuma regressão crítica, 98% de precisão gramatical e 95% de comportamento pedagógico nos casos executados, com denominador explícito. Não há taxas medidas ainda.
 
-## Próxima etapa — v1.6.3
+## Próxima etapa — homologação para v1.7.0
 
-Expandir os cenários documentais, editoriais, de acessibilidade e integridade. Revisar casos de teste que dependam de anexos reais e conversas com múltiplos turnos. Executar a homologação comportamental e registrar evidências antes de classificar a versão como estável.
+Preparar fixtures sintéticas para cenários documentais, registrar hashes e versões, executar cenários com o plugin instalado, incluindo três sessões independentes para casos críticos, e registrar resultados e evidências. Casos dependentes de anexos ou ferramentas ausentes devem ser marcados como bloqueados, nunca aprovados. A versão estável depende do atendimento aos critérios; não há data de aprovação definida.
 
 ## Limites
 
