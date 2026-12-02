@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 1.6.4 — Compatibilidade entre ambientes
+- Declaração explícita dos produtos suportados pela política da skill: CHAT, CODEX e HERMES.
+- Invocação implícita habilitada.
+- Correção textual e ensino diretamente na conversa, sem exigir Work ou terminal para tarefas simples.
+- Tratamento de ferramentas indisponíveis sem alegar execução ou leitura não realizadas.
+- Manifestos sincronizados e 190 cenários de regressão preservados. Publicação privada e validação estática confirmadas; teste de seleção e execução no chat convencional pendente.
+
 ## 1.6.3 — Qualidade documental e editorial
 - Protocolos de validação por formato, comparação de conteúdo e estrutura, preservação do original e registro de limitações.
 - Proteção de regiões técnicas em Markdown, MDX, HTML e LaTeX, incluindo código, fórmulas, componentes e metadados.

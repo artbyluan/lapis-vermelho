@@ -2,7 +2,7 @@
 
 **Você escreve. Ele corrige. Você aprende.**
 
-Professor de português brasileiro · versão 1.6.3 — em estabilização
+Professor de português brasileiro · versão 1.6.4 — em estabilização
 
 Lápis Vermelho é um plugin educacional de português brasileiro, desenvolvido para auxiliar na revisão de textos, na compreensão das regras gramaticais e no desenvolvimento da escrita autoral.
 
@@ -100,6 +100,8 @@ O suporte à leitura e à exportação depende das ferramentas disponíveis no a
 O verbo *existir* deve concordar com o sujeito plural "diversas ferramentas". Da mesma forma, o verbo *ajudar* tem como sujeito o pronome relativo "que", cujo antecedente é "diversas ferramentas", por isso deve ser flexionado no plural.
 
 ## Utilização
+
+A versão 1.6.4 declara compatibilidade da skill com os ambientes de chat, Codex e Work e orienta a resposta direta na conversa para tarefas de texto que não exigem ferramentas externas. A configuração foi validada no pacote instalado; a disponibilidade efetiva em cada interface ainda precisa ser testada. Recursos documentais e integrações dependem das capacidades do ambiente.
 
 Selecione o plugin Lápis Vermelho no ambiente compatível, envie seu texto ou documento e solicite a correção.
 

@@ -1,8 +1,12 @@
 # Qualidade e homologação
 
-## Estado atual — v1.6.3
+## Estado atual — v1.6.4
 
-Versão de manutenção, ainda não homologada como estável. Publicação privada confirmada. O pacote possui 66 arquivos e preserva os 65 caminhos anteriores. Foram verificadas a integridade ZIP, a sincronização dos manifestos e a existência de 190 identificadores únicos no pacote instalado. Os 170 cenários temáticos somam-se aos 20 casos transversais iniciais. São especificações de regressão, não resultados de execução.
+Versão de manutenção, ainda não homologada como estável. Publicação privada confirmada. O pacote possui 67 arquivos, com os 66 caminhos anteriores preservados. A integridade do ZIP, a sintaxe JSON/YAML, a sincronização de versões e a preservação dos arquivos não modificados foram verificadas. Permanecem os 190 cenários estruturados da v1.6.3, sem resultados comportamentais registrados nesta versão.
+
+### Verificação de compatibilidade
+
+A política da skill declara CHAT, CODEX e HERMES e permite invocação implícita. A configuração instalada foi conferida após publicação. A seleção pelo chat convencional, o uso de texto simples sem Work e a disponibilidade de referências e ferramentas em cada ambiente ainda exigem testes reais. A configuração não garante exposição em todas as interfaces ou contas.
 
 ## Critérios
 
