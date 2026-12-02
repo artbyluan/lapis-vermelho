@@ -2,7 +2,7 @@
 
 **Você escreve. Ele corrige. Você aprende.**
 
-Professor de português brasileiro · versão 1.3.0
+Professor de português brasileiro · versão 1.4.0
 
 Lápis Vermelho é um plugin educacional de português brasileiro, desenvolvido para auxiliar na revisão de textos, na compreensão das regras gramaticais e no desenvolvimento da escrita autoral.
 
@@ -46,6 +46,10 @@ O Modo Aprender pode ser utilizado sem um texto para revisão. A versão 1.3.0 i
 - [Manual de revisão da FUNAG](https://www.funag.gov.br/manual/index.php?title=Manual_de_Revis%C3%A3o_de_Textos_da_FUNAG).
 
 Essas referências orientam o trabalho pedagógico; não implicam certificação institucional.
+
+## Acessibilidade
+
+A versão 1.4.0 oferece opções de apresentação e ritmo de aprendizagem, incluindo correção sem vermelho, perfis de contraste, modo monocromático, alternativas textuais para diagramas e exercícios em etapas. Consulte a [política de acessibilidade](docs/ACCESSIBILITY.md).
 
 ## Identidade visual
 
