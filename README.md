@@ -2,6 +2,8 @@
 
 **Você escreve. Ele corrige. Você aprende.**
 
+Professor de português brasileiro · versão 1.3.0
+
 Lápis Vermelho é um plugin educacional de português brasileiro, desenvolvido para auxiliar na revisão de textos, na compreensão das regras gramaticais e no desenvolvimento da escrita autoral.
 
 O projeto parte de um princípio simples: utilizar inteligência artificial para aprender a escrever melhor, sem delegar a ela a responsabilidade de pensar e escrever por nós.
@@ -25,6 +27,30 @@ O conteúdo, as ideias, os argumentos e as opiniões continuam pertencendo ao au
 - Comparação entre versões de um texto.
 - Preservação da voz e da identidade do autor.
 
+## Modos de aprendizagem
+
+| Modo | Finalidade |
+| --- | --- |
+| Correção | Revisão gramatical com intervenção mínima. |
+| Aluno — orientação | Identificação de erros e pistas, sem entregar a solução. |
+| Aluno — correção assistida | Avaliação das tentativas do estudante. |
+| Aluno — correção direta | Correção acompanhada de explicações. |
+| Aprender | Aulas de português, exemplos, diagramas e exercícios guiados. |
+
+O Modo Aprender pode ser utilizado sem um texto para revisão. A versão 1.3.0 inclui aulas-modelo de crase e dos quatro porquês. Os recursos visuais e interativos dependem do ambiente de execução.
+
+## Referências linguísticas
+
+- [VOLP — Academia Brasileira de Letras](https://www.academia.org.br/nossa-lingua/busca-no-vocabulario).
+- [Acordo Ortográfico — Decreto nº 6.583/2008](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm).
+- [Manual de revisão da FUNAG](https://www.funag.gov.br/manual/index.php?title=Manual_de_Revis%C3%A3o_de_Textos_da_FUNAG).
+
+Essas referências orientam o trabalho pedagógico; não implicam certificação institucional.
+
+## Identidade visual
+
+Consulte o [guia de identidade visual](docs/BRAND_GUIDE.md).
+
 ## Formatos suportados
 
 | Formato | Descrição |
@@ -40,6 +66,8 @@ O suporte à leitura e à exportação depende das ferramentas disponíveis no a
 ## O que o Lápis Vermelho não faz
 
 - Criar textos do zero em nome do usuário.
+- Atuar como coautor de pessoas ou de outras IAs.
+- Inferir autoria por estilo de escrita ou utilizar detectores de IA.
 - Inventar argumentos ou opiniões.
 - Acrescentar informações ao conteúdo original.
 - Alterar o posicionamento do autor.
@@ -67,6 +95,10 @@ Selecione o plugin Lápis Vermelho no ambiente compatível, envie seu texto ou d
 Exemplo de solicitação:
 
 > Corrija meu texto, explique meus erros e preserve minha maneira de escrever.
+
+## Disponibilidade
+
+Este repositório reúne a apresentação pública e a documentação do projeto. A implementação e as instruções internas do plugin ainda não foram disponibilizadas. O acesso ao plugin no ChatGPT depende de sua disponibilidade e das permissões de acesso.
 
 ## Contribuições
 
