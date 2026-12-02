@@ -113,6 +113,12 @@ Exemplo de solicitação:
 
 Este repositório reúne a apresentação pública e a documentação do projeto. A implementação e as instruções internas do plugin ainda não foram disponibilizadas. O acesso ao plugin no ChatGPT depende de sua disponibilidade e das permissões de acesso.
 
+## Suporte e políticas
+
+- [Suporte](SUPPORT.md)
+- [Política de privacidade](PRIVACY.md)
+- [Termos de uso](TERMS.md)
+
 ## Contribuições
 
 Contribuições são bem-vindas, principalmente nas áreas de gramática, metodologia de ensino, revisão textual, acessibilidade e testes de preservação da autoria.
